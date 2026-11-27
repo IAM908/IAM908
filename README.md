@@ -22,7 +22,7 @@ I believe the best way to learn is by building real projects, making mistakes, a
 
 **On my radar**
 
-[![Future Skills](https://skillicons.dev/icons?i=nextjs,graphql,py,csharp,dotnet,vue,threejs&theme=dark&perline=7)](https://skillicons.dev)
+[![Future Skills](https://skillicons.dev/icons?i=nextjs,graphql,py,dotnet,vue,threejs&theme=dark&perline=7)](https://skillicons.dev)
 
 <img src="https://dummyimage.com/1x24/000/000.png" width="1" height="32" alt="" />
 
