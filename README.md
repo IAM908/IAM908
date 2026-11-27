@@ -18,17 +18,17 @@ I believe the best way to learn is by building real projects, making mistakes, a
 
 **Currently learning**
 
-[![Currently Learning](https://skillicons.dev/icons?i=docker,postman,redis&theme=dark&perline=6)](https://skillicons.dev)
+[![Currently Learning](https://skillicons.dev/icons?i=docker,redis&theme=dark&perline=6)](https://skillicons.dev)
 
 **On my radar**
 
-[![Future Skills](https://skillicons.dev/icons?i=nextjs,graphql,py,django,vue,threejs&theme=dark&perline=6)](https://skillicons.dev)
+[![Future Skills](https://skillicons.dev/icons?i=nextjs,graphql,py,csharp,dotnet,vue,threejs&theme=dark&perline=7)](https://skillicons.dev)
 
 <img src="https://dummyimage.com/1x24/000/000.png" width="1" height="32" alt="" />
 
 ## Tools
 
-[![Tools](https://skillicons.dev/icons?i=vscode,github,git,figma&theme=dark&perline=6)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=vscode,github,git,postman,figma&theme=dark&perline=6)](https://skillicons.dev)
 
 <img src="https://dummyimage.com/1x32/000/000.png" width="1" height="32" alt="" />
 
